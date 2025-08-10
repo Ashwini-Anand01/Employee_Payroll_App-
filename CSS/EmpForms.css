@@ -1,0 +1,258 @@
+/* Base Styles */
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 20px 40px;
+  background: white;
+  border-bottom: 1px solid #ccc;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.heading {
+  margin-left: 15px;
+}
+
+.employee {
+  color: #82A70C;
+  font-weight: bold;
+}
+
+.payroll {
+  color: #42515F;
+}
+
+.inner-container {
+  background: white;
+  width: 70%;
+  margin: 40px auto;
+  padding: 30px 40px;
+  border-radius: 10px;
+  min-height: 100%;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  height: 100vh;
+}
+
+.form-title {
+  text-align: left;
+  color: #2f3e50;
+  margin-bottom: 30px;
+  font-size: 24px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.form-row label {
+  width: 20%;
+  color: #34495e;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.input-field,
+textarea,
+select {
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.inline-options {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.profile-options {
+  display: flex;
+  flex-direction: row;   /* ✅ makes profile images horizontal */
+  gap: 20px;
+  flex-wrap: wrap;       /* wraps to next line if screen is small */
+  align-items: center;
+}
+
+
+.radio-profile {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.radio-profile img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.date-group {
+  display: flex;
+  gap: 10px;
+  width: 70%;
+}
+
+.date-group input,
+.date-group select {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+textarea {
+  resize: none;
+}
+
+.form-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.right-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 15px;
+  background: #ddd;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.input-salary {
+  width: 50%;
+  padding: 10px;
+  font-size: 18px;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .inner-container {
+    width: 90%;
+    padding: 25px;
+  }
+
+  .form-row label {
+    width: 100%;
+  }
+
+  .input-field,
+  textarea,
+  select,
+  .date-group {
+    width: 100%;
+  }
+
+  .form-title {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-row label {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .input-field,
+  textarea,
+  select,
+  .date-group {
+    width: 100%;
+  }
+
+  .inner-container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .form-title {
+    font-size: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .form-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .right-buttons {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-title {
+    font-size: 18px;
+  }
+
+  .input-field,
+  textarea,
+  select {
+    font-size: 14px;
+  }
+
+  .date-group input,
+  .date-group select {
+    font-size: 14px;
+  }
+
+  .radio-profile img {
+    width: 35px;
+    height: 35px;
+  }
+}
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+  display: block;
+  width: 100%;
+}
+
+.form-row {
+  flex-direction: column; /* make label/input stack */
+  align-items: flex-start;
+}
+
+.form-row label {
+  width: 100%;
+  margin-bottom: 5px;
+}
+

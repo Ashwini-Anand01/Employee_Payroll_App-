@@ -1,0 +1,40 @@
+{
+  "employee": [
+    {
+      "id": "0a2f",
+      "name": "Mark Lee",
+      "profile": "https://i.pravatar.cc/40?img=1",
+      "gender": "Male",
+      "department": [
+        "HR"
+      ],
+      "salary": "₹40000",
+      "startdate": "6 April 2020",
+      "notes": "good"
+    },
+    {
+      "id": "6aad",
+      "name": "Mark Wood",
+      "profile": "https://i.pravatar.cc/40?img=3",
+      "gender": "Male",
+      "department": [
+        "Sales"
+      ],
+      "salary": "₹40000",
+      "startdate": "6 April 2018",
+      "notes": "nice"
+    },
+    {
+      "id": "2479",
+      "name": "Roman ONE",
+      "profile": "https://i.pravatar.cc/40?img=8",
+      "gender": "Male",
+      "department": [
+        "HR"
+      ],
+      "salary": "₹40000",
+      "startdate": "9 June 2017",
+      "notes": "nice"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="../CSS/EmpTable.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="headerbox">
+      <div class="logo">
+        <img src="https://img.icons8.com/ios-filled/50/82A70C/employee-card.png" alt="Logo" class="logo-img" />
+        <div class="textbox">         
+          <span class="headerEMPLOYEE">EMPLOYEE</span><br>
+          <span class="headerPAYROLL">PAYROLL</span> 
+        </div> 
+      </div>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="header-row">
+      <h2>Employee Details</h2>
+      <div class="actions">
+        <button class="search-toggle-btn">
+          <img src="https://img.icons8.com/ios-filled/24/search.png" alt="Search Icon"/>
+        </button>
+        <input type="text" placeholder="Search..." class="search-box" />
+        <button class="add-user-btn" onclick="localStorage.removeItem('editId'); location.href='../HTML/EmpForms.html'">+ Add User</button>
+      </div>
+    </div>
+
+    <div class="total-table">
+      <table class="employee-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>NAME</th>
+            <th>GENDER</th>
+            <th>DEPARTMENT</th>
+            <th>SALARY</th>
+            <th>START DATE</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody id="employee-data">
+          <!-- Rows injected using jQuery -->
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="../JS/Table.js"></script>
+</body>
+</html>
